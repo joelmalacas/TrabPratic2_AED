@@ -2,6 +2,8 @@ package Algoritmos;
 
 import java.io.File;
 import java.io.FileNotFoundException;
+import java.io.FileWriter;
+import java.io.PrintWriter;
 import java.util.Scanner;
 
 public class Ficheiro {
@@ -55,4 +57,15 @@ public class Ficheiro {
         return n;
     }
 
+    public static void exportarCSV(String output, String caminho) {
+        PrintWriter ficheiro = null;
+        try {
+            ficheiro = new PrintWriter(new FileWriter(caminho, true));
+        } catch (Exception e) {
+            e.printStackTrace();
+            System.exit(0);
+        }
+        ficheiro.print(output + "\n");
+        ficheiro.close();
+    }
 }

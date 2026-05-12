@@ -30,6 +30,8 @@ public class Main {
             //Teste da Árvore binária balanced
             testeArvoreBinBalanced(arvoreBinariaBalanced, n, i);
         }
+
+        System.out.println("Testes concluídos & exportados para o ficheiro export.csv");
     }
 
     private static void testeLLDesordenada(ListaLigada lista, int[] n, int escolhido) {
@@ -47,9 +49,12 @@ public class Main {
         long resRetirar = lista.retirar(pos);
 
         //Output's
-        System.out.println("=====Lista Ligada Desordenada=====");
-        System.out.println("Procura com o elemento: (" + escolhido + ") --> " + resProcura + " ns ");
-        System.out.println("Retirar com o elemento: (" + escolhido + ") --> " + (lista.tempoProcura + resRetirar) + " ns");
+        String resultado = String.format(
+                "=====Lista Ligada Desordenada=====\nProcura com o elemento: (%s) --> %s ns \nRetirar com o elemento: (%s) --> %s ns",
+                escolhido, resProcura, escolhido, (lista.tempoProcura + resRetirar)
+        );
+
+        Ficheiro.exportarCSV(resultado, "export.csv");
 
         //Limpar a lista
         lista.limpar();
@@ -70,9 +75,14 @@ public class Main {
         long resRetirar = lista.retirar(pos);
 
         //Output's
-        System.out.println("\n=====Lista Ligada Ordenada=====");
-        System.out.println("Procura com o elemento: (" + escolhido + ") --> " + resProcura + " ns ");
-        System.out.println("Retirar com o elemento: (" + escolhido + ") --> " + (lista.tempoProcura + resRetirar) + " ns");
+        String resultado = String.format(
+                "\n=====Lista Ligada Ordenada=====" +
+                        "\nProcura com o elemento: (%s) --> %s ns " +
+                        "\nRetirar com o elemento: (%s) --> %s ns",
+                escolhido, resProcura, escolhido, (lista.tempoProcura + resRetirar)
+        );
+
+        Ficheiro.exportarCSV(resultado, "export.csv");
 
         //Limpar a lista
         lista.limpar();
@@ -89,9 +99,12 @@ public class Main {
         long resEliminar = arvoreBinaria.eliminar(escolhido);
 
         //Output's
-        System.out.println("\n=====Árvore Binária Ordenada=====");
-        System.out.println("Procura com o elemento: (" + escolhido + ") --> " + resElem + " ns");
-        System.out.println("Eliminar com o elemento: (" + escolhido + ") --> " + resEliminar + " ns");
+        String resultado = String.format(
+                "\n=====Árvore Binária Ordenada=====\nProcura com o elemento: (%s) --> %s ns\nEliminar com o elemento: (%s) --> %s ns",
+                escolhido, resElem, escolhido, resEliminar
+        );
+
+        Ficheiro.exportarCSV(resultado, "export.csv");
 
         arvoreBinaria.limpar();
     }
@@ -107,9 +120,12 @@ public class Main {
         long resEliminar = arvoreBinariaBalanced.eliminar(escolhido);
 
         //Output's
-        System.out.println("\n=====Árvore Binária Balanceada=====");
-        System.out.println("Procura com o elemento: (" + escolhido + ") --> " + resElem + " ns");
-        System.out.println("Eliminar com o elemento: (" + escolhido + ") --> " + resEliminar + " ns");
+        String resultado = String.format(
+                "\n=====Árvore Binária Balanceada=====\nProcura com o elemento: (%s) --> %s ns\nEliminar com o elemento: (%s) --> %s ns",
+                escolhido, resElem, escolhido, resEliminar
+        );
+
+        Ficheiro.exportarCSV(resultado, "export.csv");
 
         arvoreBinariaBalanced.limpar();
     }
