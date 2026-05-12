@@ -62,10 +62,18 @@ public class Ficheiro {
         try {
             ficheiro = new PrintWriter(new FileWriter(caminho, true));
         } catch (Exception e) {
-            e.printStackTrace();
+            System.out.println("Erro: " + e);
             System.exit(0);
         }
         ficheiro.print(output + "\n");
         ficheiro.close();
+    }
+
+    public static void limparCSV(String caminho) {
+        try {
+            new PrintWriter(caminho).close();
+        } catch (Exception e) {
+            System.out.println("Erro: " + e);
+        }
     }
 }

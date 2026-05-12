@@ -19,6 +19,9 @@ public class Main {
         //Elementos escolhidos a procurar/remover
         int[] escolhido = {-500000, -400000, -300000, -200000, -100000, 0, 100000, 200000, 300000, 400000, 500000};
 
+        //Apagar o ficheiro export.csv
+        Ficheiro.limparCSV("export.csv");
+
         for (int i : escolhido) {
             //Testes da lista ligada (Ordenada) & (Desordenada)
             testeLLOrdenada(lista, n, i);
