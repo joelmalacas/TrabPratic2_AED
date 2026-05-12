@@ -34,17 +34,6 @@ public class ArvoreBinaria {
         return n;
     }
 
-    public int[] printArrayOrdenado() {
-        int[] resultado = new int[i];
-        int i = 0;
-        ArvoreBinaria.No proximo = menor();
-        while (proximo != null) {
-            resultado[i++] = proximo.oElemento;
-            proximo = sucessor(proximo);
-        }
-        return resultado;
-    }
-
     public void inserir(int novo) {
         No novoNo = new No(novo);
         No anterior = null;
@@ -88,45 +77,12 @@ public class ArvoreBinaria {
         return fim - inicio;
     }
 
-    No menor() {
-        if (raiz == null) return null;
-        return menorNo(raiz);
-    }
-
-    public int maior() {
-        if (raiz == null)
-            throw new RuntimeException("Árvore vazia");
-        return maiorNo(raiz).oElemento;
-    }
-
-    No sucessor(int valor) {
-        No pos = procura(valor);
-        return sucessor(pos);
-    }
-
     No sucessor(No pos) {
         if (pos.dir != null)
             return menorNo(pos.dir);
         No actual = pos;
         No ancestral = actual.pai;
         while (ancestral != null && ancestral.dir == actual) {
-            actual = ancestral;
-            ancestral = ancestral.pai;
-        }
-        return ancestral;
-    }
-
-    public No predecessor(int valor) {
-        No pos = procura(valor);
-        return predecessor(pos);
-    }
-
-    public No predecessor(No pos) {
-        if (pos.esq != null)
-            return maiorNo(pos.esq);
-        No actual = pos;
-        No ancestral = actual.pai;
-        while (ancestral != null && ancestral.esq == actual) {
             actual = ancestral;
             ancestral = ancestral.pai;
         }
@@ -177,53 +133,11 @@ public class ArvoreBinaria {
         nElems = 0;
     }
 
-    public void listarOrdem() {
-        listarOrdem(raiz);
-    }
-
-    private void listarOrdem(No no) {
-        if (no == null) return;
-        listarOrdem(no.esq);
-        System.out.println(no.oElemento);
-        listarOrdem(no.dir);
-    }
-
-    public void listarOrdemIterativa() {
-        if (raiz == null) return;
-        No proximo = menor();
-        while (proximo != null) {
-            System.out.println(proximo.oElemento);
-            proximo = sucessor(proximo);
-        }
-    }
-
-    private void listarPreOrdem(No no) {
-        if (no == null) return;
-        System.out.println(no.oElemento);
-        listarPreOrdem(no.esq);
-        listarPreOrdem(no.dir);
-    }
-
-    private void listarPosOrdem(No no) {
-        if (no == null) return;
-        listarPosOrdem(no.esq);
-        listarPosOrdem(no.dir);
-        System.out.println(no.oElemento);
-    }
-
     private No menorNo(No inicio) {
         if (inicio == null) return null;
         No actual = inicio;
         while (actual.esq != null)
             actual = actual.esq;
-        return actual;
-    }
-
-    public No maiorNo(No inicio) {
-        if (inicio == null) return null;
-        No actual = inicio;
-        while (actual.dir != null)
-            actual = actual.dir;
         return actual;
     }
 }

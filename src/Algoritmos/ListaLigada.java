@@ -174,70 +174,10 @@ public class ListaLigada {
         return actual == null? -1: pos;
     }
 
-    public int procuraFim( Object e ) {
-        return procuraFim( e, nElementos );
-    }
-
-    public int procuraFim( Object e, int posFim ) {
-        if( !eIndiceValido( posFim ) )
-            throw new ArrayIndexOutOfBoundsException( posFim );
-        No actual = cabeca;
-        int pos = 0;
-        int ultimaPos = -1;
-        while( actual != null && pos < posFim ) {
-            if( actual.item.equals( e ) )
-                ultimaPos = pos;
-            pos++;
-            actual = actual.prox;
-        }
-        return ultimaPos;
-    }
-
-    public boolean estaPresente( Object e ) {
-        return procura( e ) != -1;
-    }
-
-    public int numRepeticoes( Object e ) {
-        No actual = cabeca;
-        int nVezes = 0;
-        while( actual != null ) {
-            if( actual.item.equals( e ) )
-                nVezes++;
-            actual = actual.prox;
-        }
-        return nVezes;
-    }
-
     public void retirar( Object e ){
         // solução pouco eficaz!!!
         int idx = procura( e );
         if( idx != -1 )
             retirar( idx );
-    }
-
-    public Object get( int idx ) {
-        if( !eIndiceValido( idx ) )
-            throw new ArrayIndexOutOfBoundsException( idx );
-        No actual = cabeca;
-        int pos = 0;
-        while( pos < idx ) {
-            pos++;
-            actual = actual.prox;
-        }
-        return actual.item;
-    }
-
-    public Object set( Object e, int idx ) {
-        if( !eIndiceValido( idx ) )
-            throw new ArrayIndexOutOfBoundsException( idx );
-        No actual = cabeca;
-        int pos = 0;
-        while( pos < idx ) {
-            pos++;
-            actual = actual.prox;
-        }
-        Object antigo = actual.item;
-        actual.item = e;
-        return antigo;
     }
 }
