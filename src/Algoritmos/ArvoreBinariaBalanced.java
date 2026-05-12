@@ -29,27 +29,27 @@ public class ArvoreBinariaBalanced {
     }
 
     // Procurar elemento - retorna tempo em nanosegundos
-    public long procuraElemento(int val) {
+    public long procuraElemento(long val) {
         long inicio = System.nanoTime();
         procurarNo(root, val);
         return System.nanoTime() - inicio;
     }
 
-    private TreeNode procurarNo(TreeNode node, int val) {
+    private TreeNode procurarNo(TreeNode node, long val) {
         if (node == null || node.val == val) return node;
         if (val < node.val) return procurarNo(node.left, val);
         return procurarNo(node.right, val);
     }
 
     // Eliminar elemento - retorna tempo em nanosegundos
-    public long eliminar(int val) {
+    public long eliminar(long val) {
         long inicio = System.nanoTime();
         root = eliminarNo(root, val);
         root = balanceTree(root);
         return System.nanoTime() - inicio;
     }
 
-    private TreeNode eliminarNo(TreeNode node, int val) {
+    private TreeNode eliminarNo(TreeNode node, long val) {
         if (node == null) return null;
         if (val < node.val) node.left = eliminarNo(node.left, val);
         else if (val > node.val) node.right = eliminarNo(node.right, val);
@@ -119,20 +119,22 @@ public class ArvoreBinariaBalanced {
         pseudoRoot.right = root;
 
         // Contar nós
-        int size = 0;
-        TreeNode tail = pseudoRoot;
-        TreeNode rest = tail.right;
-        while (rest != null) {
-            size++;
-            tail = rest;
-            rest = rest.right;
-        }
+        int size = contarNos(root);
 
         // Resetar para aplicar o algoritmo
         treeToVine(pseudoRoot);
         vineToTree(pseudoRoot, size);
 
         return pseudoRoot.right;
+    }
+
+    private int contarNos(TreeNode node) {
+        if (node == null) return 0;
+        return 1 + contarNos(node.left) + contarNos(node.right);
+    }
+
+    public void limpar() {
+        root = null;
     }
 
     // Travessia in-order para verificar o resultado

@@ -67,7 +67,7 @@ public class ArvoreBinaria {
         nElems++;
     }
 
-    public No procura(int x) {
+    public No procura(long x) {
         No actual = raiz;
 
         while (actual != null && actual.oElemento != x) {
@@ -79,7 +79,7 @@ public class ArvoreBinaria {
         return actual;
     }
 
-    public long procuraElemento(int x) {
+    public long procuraElemento(long x) {
         long inicio = System.nanoTime();
         No actual = procura(x);
         long fim = System.nanoTime();
@@ -133,11 +133,16 @@ public class ArvoreBinaria {
         return ancestral;
     }
 
-    public long eliminar(int x) {
+    public long eliminar(long x) {
         long inicio = System.nanoTime();
 
         No actual, aApagar, filho, pai;
         actual = procura(x);
+
+        if (actual == null) {
+            long fim = System.nanoTime();
+            return fim - inicio;
+        }
 
         if (actual.esq == null || actual.dir == null)
             aApagar = actual;

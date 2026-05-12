@@ -118,14 +118,15 @@ public class ListaLigada {
         long fim = System.nanoTime();
         tempoProcura = fim - inicio;
 
-        return pos;
+        return actual == null ? -1 : pos;
     }
 
     public long retirar( int idx ){
         long inicio = System.nanoTime();
 
-        if( !eIndiceValido( idx ) )
-            throw new ArrayIndexOutOfBoundsException( idx );
+        if( idx == -1 || !eIndiceValido( idx ) )
+            return 0;
+
         No actual = cabeca;
         No anterior = null;
         int pos = 0;
@@ -134,6 +135,9 @@ public class ListaLigada {
             actual = actual.prox;
             pos++;
         }
+
+        if( actual == null ) return 0;
+
         if( anterior != null )
             anterior.prox = actual.prox;
         else
@@ -236,5 +240,4 @@ public class ListaLigada {
         actual.item = e;
         return antigo;
     }
-
 }

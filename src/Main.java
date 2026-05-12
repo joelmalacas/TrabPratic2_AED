@@ -16,18 +16,20 @@ public class Main {
         //Ler o ficheiro & armazenar no vetor aux
         int[] n = Ficheiro.LerFicheiro(CAMINHO);
 
-        //Elemento escolhido a procurar/remover
-        int escolhido = 2003;
+        //Elementos escolhidos a procurar/remover
+        int[] escolhido = {-500000, -400000, -300000, -200000, -100000, 0, 100000, 200000, 300000, 400000, 500000};
 
-        //Testes da lista ligada (Ordenada) & (Desordenada)
-        testeLLOrdenada(lista, n, escolhido);
-        testeLLDesordenada(lista, n, escolhido);
+        for (int i : escolhido) {
+            //Testes da lista ligada (Ordenada) & (Desordenada)
+            testeLLOrdenada(lista, n, i);
+            testeLLDesordenada(lista, n, i);
 
-        //Teste da Árvore binária
-        testeArvoreBin(arvoreBinaria, n, escolhido);
+            //Teste da Árvore binária
+            testeArvoreBin(arvoreBinaria, n, i);
 
-        //Teste da Árvore binária balanced
-        testeArvoreBinBalanced(arvoreBinariaBalanced, n, escolhido);
+            //Teste da Árvore binária balanced
+            testeArvoreBinBalanced(arvoreBinariaBalanced, n, i);
+        }
     }
 
     private static void testeLLDesordenada(ListaLigada lista, int[] n, int escolhido) {
@@ -37,7 +39,8 @@ public class Main {
         }
 
         //Procurar o elemento
-        long resProcura = lista.procura(escolhido);
+        lista.procurar(escolhido);
+        long resProcura = lista.tempoProcura;
 
         //Remover o elemento
         int pos = lista.procurar(escolhido);
@@ -59,7 +62,8 @@ public class Main {
         }
 
         //Procurar o elemento
-        long resProcura = lista.procura(escolhido);
+        lista.procurar(escolhido);
+        long resProcura = lista.tempoProcura;
 
         //Remover o elemento
         int pos = lista.procurar(escolhido);
@@ -88,6 +92,8 @@ public class Main {
         System.out.println("\n=====Árvore Binária Ordenada=====");
         System.out.println("Procura com o elemento: (" + escolhido + ") --> " + resElem + " ns");
         System.out.println("Eliminar com o elemento: (" + escolhido + ") --> " + resEliminar + " ns");
+
+        arvoreBinaria.limpar();
     }
 
     private static void testeArvoreBinBalanced(ArvoreBinariaBalanced arvoreBinariaBalanced, int[] n, int escolhido) {
@@ -104,5 +110,7 @@ public class Main {
         System.out.println("\n=====Árvore Binária Balanceada=====");
         System.out.println("Procura com o elemento: (" + escolhido + ") --> " + resElem + " ns");
         System.out.println("Eliminar com o elemento: (" + escolhido + ") --> " + resEliminar + " ns");
+
+        arvoreBinariaBalanced.limpar();
     }
 }
