@@ -100,7 +100,7 @@ public class Main {
 
         //Output's
         String resultado = String.format(
-                "\n=====Árvore Binária Ordenada=====\nProcura com o elemento: (%s) --> %s ns\nEliminar com o elemento: (%s) --> %s ns",
+                "\n=====Árvore Binária=====\nProcura com o elemento: (%s) --> %s ns\nEliminar com o elemento: (%s) --> %s ns",
                 escolhido, resElem, escolhido, resEliminar
         );
 
