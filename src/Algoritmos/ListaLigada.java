@@ -106,7 +106,7 @@ public class ListaLigada {
 
     public int procurar( Object e ){
 
-        long inicio = System.currentTimeMillis();
+        long inicio = System.nanoTime();
 
         No actual = cabeca;
         int pos = 0;
@@ -115,14 +115,14 @@ public class ListaLigada {
             pos++;
         }
 
-        long fim = System.currentTimeMillis();
+        long fim = System.nanoTime();
         tempoProcura = fim - inicio;
 
         return pos;
     }
 
     public long retirar( int idx ){
-        long inicio = System.currentTimeMillis();
+        long inicio = System.nanoTime();
 
         if( !eIndiceValido( idx ) )
             throw new ArrayIndexOutOfBoundsException( idx );
@@ -140,7 +140,7 @@ public class ListaLigada {
             cabeca = actual.prox;
         nElementos--;
 
-        long fim = System.currentTimeMillis();
+        long fim = System.nanoTime();
 
         return fim - inicio;
     }

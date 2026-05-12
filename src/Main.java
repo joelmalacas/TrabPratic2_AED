@@ -1,10 +1,6 @@
 import Algoritmos.Ficheiro;
 import Algoritmos.ListaLigada;
 
-import java.util.Arrays;
-
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
         //Instâncias
@@ -40,8 +36,8 @@ public class Main {
 
         //Output's
         System.out.println("=====Lista Ligada Desordenada=====");
-        System.out.println("Procura com o elemento: (" + escolhido + ") --> " + resProcura + " ms ");
-        System.out.println("Retirar com o elemento: (" + escolhido + ") --> " + (lista.tempoProcura + resRetirar) + " ms");
+        System.out.println("Procura com o elemento: (" + escolhido + ") --> " + resProcura + " ns ");
+        System.out.println("Retirar com o elemento: (" + escolhido + ") --> " + (lista.tempoProcura + resRetirar) + " ns");
 
         //Limpar a lista
         lista.limpar();
@@ -62,8 +58,8 @@ public class Main {
 
         //Output's
         System.out.println("\n=====Lista Ligada Ordenada=====");
-        System.out.println("Procura com o elemento: (" + escolhido + ") --> " + resProcura + " ms ");
-        System.out.println("Retirar com o elemento: (" + escolhido + ") --> " + (lista.tempoProcura + resRetirar) + " ms");
+        System.out.println("Procura com o elemento: (" + escolhido + ") --> " + resProcura + " ns ");
+        System.out.println("Retirar com o elemento: (" + escolhido + ") --> " + (lista.tempoProcura + resRetirar) + " ns");
 
         //Limpar a lista
         lista.limpar();
