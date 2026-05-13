@@ -1,165 +1,165 @@
 
 =====Lista Ligada Ordenada=====
-Procura com o elemento: (-500000) --> 807300 ns 
-Retirar com o elemento: (-500000) --> 451300 ns
+Procura com o elemento: (-500000) --> 1008358 ns 
+Retirar com o elemento: (-500000) --> 747913 ns
 =====Lista Ligada Desordenada=====
-Procura com o elemento: (-500000) --> 491900 ns 
-Retirar com o elemento: (-500000) --> 494000 ns
+Procura com o elemento: (-500000) --> 600192 ns 
+Retirar com o elemento: (-500000) --> 505461 ns
 
 =====Árvore Binária=====
-Procura com o elemento: (-500000) --> 3900 ns
-Eliminar com o elemento: (-500000) --> 400 ns
+Procura com o elemento: (-500000) --> 1583 ns
+Eliminar com o elemento: (-500000) --> 461 ns
 
 =====Árvore Binária Balanceada=====
-Procura com o elemento: (-500000) --> 3300 ns
-Eliminar com o elemento: (-500000) --> 1385700 ns
+Procura com o elemento: (-500000) --> 1774 ns
+Eliminar com o elemento: (-500000) --> 1273653 ns
 
 =====Lista Ligada Ordenada=====
-Procura com o elemento: (-400000) --> 141100 ns 
-Retirar com o elemento: (-400000) --> 136200 ns
+Procura com o elemento: (-400000) --> 161006 ns 
+Retirar com o elemento: (-400000) --> 177187 ns
 =====Lista Ligada Desordenada=====
-Procura com o elemento: (-400000) --> 151600 ns 
-Retirar com o elemento: (-400000) --> 87600 ns
+Procura com o elemento: (-400000) --> 144775 ns 
+Retirar com o elemento: (-400000) --> 96484 ns
 
 =====Árvore Binária=====
-Procura com o elemento: (-400000) --> 3800 ns
-Eliminar com o elemento: (-400000) --> 300 ns
+Procura com o elemento: (-400000) --> 2505 ns
+Eliminar com o elemento: (-400000) --> 551 ns
 
 =====Árvore Binária Balanceada=====
-Procura com o elemento: (-400000) --> 1400 ns
-Eliminar com o elemento: (-400000) --> 856400 ns
+Procura com o elemento: (-400000) --> 1133 ns
+Eliminar com o elemento: (-400000) --> 668061 ns
 
 =====Lista Ligada Ordenada=====
-Procura com o elemento: (-300000) --> 85800 ns 
-Retirar com o elemento: (-300000) --> 85000 ns
+Procura com o elemento: (-300000) --> 113917 ns 
+Retirar com o elemento: (-300000) --> 116321 ns
 =====Lista Ligada Desordenada=====
-Procura com o elemento: (-300000) --> 35600 ns 
-Retirar com o elemento: (-300000) --> 34200 ns
+Procura com o elemento: (-300000) --> 33594 ns 
+Retirar com o elemento: (-300000) --> 34406 ns
 
 =====Árvore Binária=====
-Procura com o elemento: (-300000) --> 1300 ns
-Eliminar com o elemento: (-300000) --> 400 ns
+Procura com o elemento: (-300000) --> 2946 ns
+Eliminar com o elemento: (-300000) --> 381 ns
 
 =====Árvore Binária Balanceada=====
-Procura com o elemento: (-300000) --> 1200 ns
-Eliminar com o elemento: (-300000) --> 485800 ns
+Procura com o elemento: (-300000) --> 1022 ns
+Eliminar com o elemento: (-300000) --> 401614 ns
 
 =====Lista Ligada Ordenada=====
-Procura com o elemento: (-200000) --> 92000 ns 
-Retirar com o elemento: (-200000) --> 93200 ns
+Procura com o elemento: (-200000) --> 117534 ns 
+Retirar com o elemento: (-200000) --> 117213 ns
 =====Lista Ligada Desordenada=====
-Procura com o elemento: (-200000) --> 36100 ns 
-Retirar com o elemento: (-200000) --> 36000 ns
+Procura com o elemento: (-200000) --> 33704 ns 
+Retirar com o elemento: (-200000) --> 32642 ns
 
 =====Árvore Binária=====
-Procura com o elemento: (-200000) --> 2600 ns
-Eliminar com o elemento: (-200000) --> 300 ns
+Procura com o elemento: (-200000) --> 1633 ns
+Eliminar com o elemento: (-200000) --> 341 ns
 
 =====Árvore Binária Balanceada=====
-Procura com o elemento: (-200000) --> 1000 ns
-Eliminar com o elemento: (-200000) --> 520700 ns
+Procura com o elemento: (-200000) --> 3246 ns
+Eliminar com o elemento: (-200000) --> 393539 ns
 
 =====Lista Ligada Ordenada=====
-Procura com o elemento: (-100000) --> 94400 ns 
-Retirar com o elemento: (-100000) --> 91100 ns
+Procura com o elemento: (-100000) --> 130980 ns 
+Retirar com o elemento: (-100000) --> 116722 ns
 =====Lista Ligada Desordenada=====
-Procura com o elemento: (-100000) --> 39700 ns 
-Retirar com o elemento: (-100000) --> 37100 ns
+Procura com o elemento: (-100000) --> 34466 ns 
+Retirar com o elemento: (-100000) --> 32842 ns
 
 =====Árvore Binária=====
-Procura com o elemento: (-100000) --> 4500 ns
-Eliminar com o elemento: (-100000) --> 500 ns
+Procura com o elemento: (-100000) --> 1864 ns
+Eliminar com o elemento: (-100000) --> 391 ns
 
 =====Árvore Binária Balanceada=====
-Procura com o elemento: (-100000) --> 1900 ns
-Eliminar com o elemento: (-100000) --> 387200 ns
+Procura com o elemento: (-100000) --> 931 ns
+Eliminar com o elemento: (-100000) --> 437692 ns
 
 =====Lista Ligada Ordenada=====
-Procura com o elemento: (0) --> 128600 ns 
-Retirar com o elemento: (0) --> 165200 ns
+Procura com o elemento: (0) --> 99650 ns 
+Retirar com o elemento: (0) --> 204669 ns
 =====Lista Ligada Desordenada=====
-Procura com o elemento: (0) --> 22200 ns 
-Retirar com o elemento: (0) --> 34800 ns
+Procura com o elemento: (0) --> 21581 ns 
+Retirar com o elemento: (0) --> 35036 ns
 
 =====Árvore Binária=====
-Procura com o elemento: (0) --> 3200 ns
-Eliminar com o elemento: (0) --> 1400 ns
+Procura com o elemento: (0) --> 1462 ns
+Eliminar com o elemento: (0) --> 1333 ns
 
 =====Árvore Binária Balanceada=====
-Procura com o elemento: (0) --> 1500 ns
-Eliminar com o elemento: (0) --> 348400 ns
+Procura com o elemento: (0) --> 1032 ns
+Eliminar com o elemento: (0) --> 334145 ns
 
 =====Lista Ligada Ordenada=====
-Procura com o elemento: (100000) --> 103300 ns 
-Retirar com o elemento: (100000) --> 102500 ns
+Procura com o elemento: (100000) --> 121662 ns 
+Retirar com o elemento: (100000) --> 117824 ns
 =====Lista Ligada Desordenada=====
-Procura com o elemento: (100000) --> 33300 ns 
-Retirar com o elemento: (100000) --> 30700 ns
+Procura com o elemento: (100000) --> 32061 ns 
+Retirar com o elemento: (100000) --> 31079 ns
 
 =====Árvore Binária=====
-Procura com o elemento: (100000) --> 2400 ns
-Eliminar com o elemento: (100000) --> 500 ns
+Procura com o elemento: (100000) --> 912 ns
+Eliminar com o elemento: (100000) --> 521 ns
 
 =====Árvore Binária Balanceada=====
-Procura com o elemento: (100000) --> 1800 ns
-Eliminar com o elemento: (100000) --> 350300 ns
+Procura com o elemento: (100000) --> 881 ns
+Eliminar com o elemento: (100000) --> 326511 ns
 
 =====Lista Ligada Ordenada=====
-Procura com o elemento: (200000) --> 102800 ns 
-Retirar com o elemento: (200000) --> 119500 ns
+Procura com o elemento: (200000) --> 120710 ns 
+Retirar com o elemento: (200000) --> 114428 ns
 =====Lista Ligada Desordenada=====
-Procura com o elemento: (200000) --> 32400 ns 
-Retirar com o elemento: (200000) --> 30800 ns
+Procura com o elemento: (200000) --> 32572 ns 
+Retirar com o elemento: (200000) --> 31069 ns
 
 =====Árvore Binária=====
-Procura com o elemento: (200000) --> 2100 ns
-Eliminar com o elemento: (200000) --> 500 ns
+Procura com o elemento: (200000) --> 1102 ns
+Eliminar com o elemento: (200000) --> 521 ns
 
 =====Árvore Binária Balanceada=====
-Procura com o elemento: (200000) --> 1300 ns
-Eliminar com o elemento: (200000) --> 289500 ns
+Procura com o elemento: (200000) --> 1062 ns
+Eliminar com o elemento: (200000) --> 424237 ns
 
 =====Lista Ligada Ordenada=====
-Procura com o elemento: (300000) --> 102200 ns 
-Retirar com o elemento: (300000) --> 93900 ns
+Procura com o elemento: (300000) --> 117594 ns 
+Retirar com o elemento: (300000) --> 123314 ns
 =====Lista Ligada Desordenada=====
-Procura com o elemento: (300000) --> 32300 ns 
-Retirar com o elemento: (300000) --> 30700 ns
+Procura com o elemento: (300000) --> 32101 ns 
+Retirar com o elemento: (300000) --> 31039 ns
 
 =====Árvore Binária=====
-Procura com o elemento: (300000) --> 1500 ns
-Eliminar com o elemento: (300000) --> 400 ns
+Procura com o elemento: (300000) --> 851 ns
+Eliminar com o elemento: (300000) --> 481 ns
 
 =====Árvore Binária Balanceada=====
-Procura com o elemento: (300000) --> 5000 ns
-Eliminar com o elemento: (300000) --> 302100 ns
+Procura com o elemento: (300000) --> 4779 ns
+Eliminar com o elemento: (300000) --> 339676 ns
 
 =====Lista Ligada Ordenada=====
-Procura com o elemento: (400000) --> 95600 ns 
-Retirar com o elemento: (400000) --> 91500 ns
+Procura com o elemento: (400000) --> 121892 ns 
+Retirar com o elemento: (400000) --> 114027 ns
 =====Lista Ligada Desordenada=====
-Procura com o elemento: (400000) --> 33200 ns 
-Retirar com o elemento: (400000) --> 30700 ns
+Procura com o elemento: (400000) --> 32993 ns 
+Retirar com o elemento: (400000) --> 31079 ns
 
 =====Árvore Binária=====
-Procura com o elemento: (400000) --> 2100 ns
-Eliminar com o elemento: (400000) --> 300 ns
+Procura com o elemento: (400000) --> 1934 ns
+Eliminar com o elemento: (400000) --> 501 ns
 
 =====Árvore Binária Balanceada=====
-Procura com o elemento: (400000) --> 1100 ns
-Eliminar com o elemento: (400000) --> 412600 ns
+Procura com o elemento: (400000) --> 882 ns
+Eliminar com o elemento: (400000) --> 331310 ns
 
 =====Lista Ligada Ordenada=====
-Procura com o elemento: (500000) --> 94700 ns 
-Retirar com o elemento: (500000) --> 95000 ns
+Procura com o elemento: (500000) --> 115159 ns 
+Retirar com o elemento: (500000) --> 117203 ns
 =====Lista Ligada Desordenada=====
-Procura com o elemento: (500000) --> 32300 ns 
-Retirar com o elemento: (500000) --> 30700 ns
+Procura com o elemento: (500000) --> 33674 ns 
+Retirar com o elemento: (500000) --> 31199 ns
 
 =====Árvore Binária=====
-Procura com o elemento: (500000) --> 2300 ns
-Eliminar com o elemento: (500000) --> 500 ns
+Procura com o elemento: (500000) --> 1423 ns
+Eliminar com o elemento: (500000) --> 471 ns
 
 =====Árvore Binária Balanceada=====
-Procura com o elemento: (500000) --> 1500 ns
-Eliminar com o elemento: (500000) --> 385000 ns
+Procura com o elemento: (500000) --> 851 ns
+Eliminar com o elemento: (500000) --> 329617 ns
