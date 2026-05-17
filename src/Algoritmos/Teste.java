@@ -4,104 +4,129 @@ public class Teste {
 
     public Teste() {}
 
-    public void LLDesordenada(ListaLigada lista, int[] n, int escolhido) {
-        //Colocar os números no array na lista
-        for (int i = 0; i < n.length; i++) {
-            lista.inserir(n[i], i);
-        }
+    public String procura(ListaLigada lista, ListaLigadaOrdenada listaligadaOrdenada, ArvoreBinaria arv, ArvoreBinaria arvDSW , int escolhido) {
+
+        //======LISTA======
+        long inicioLL = System.nanoTime();
 
         //Procurar o elemento
         lista.procurar(escolhido);
-        long resProcura = lista.tempoProcura;
 
-        //Remover o elemento
-        int pos = lista.procurar(escolhido);
-        long resRetirar = lista.retirar(pos);
+        long fimLL = System.nanoTime();
+        //=====================
 
-        //Output's
+        //===LISTA ORDENADA====
+        long inicioLLORD = System.nanoTime();
+
+        listaligadaOrdenada.procurar(escolhido);
+
+        long fimLLORD = System.nanoTime();
+        //=====================
+
+        //=====Arvore======
+        long inicioArvore = System.nanoTime();
+
+        arv.procurar(escolhido);
+
+        long fimArvore = System.nanoTime();
+        //=================
+
+        //====Arvore DWS=====
+        long inicioArvoreDSW = System.nanoTime();
+
+        arvDSW.procurar(escolhido);
+
+        long fimArvoreDSW = System.nanoTime();
+        //===================
+
+        //=====Aloca os tempos=====
+        long tempoLL = fimLL - inicioLL;
+        long tempoLLORD = fimLLORD - inicioLLORD;
+        long tempoArvore = fimArvore - inicioArvore;
+        long tempoArvoreDSW = fimArvoreDSW - inicioArvoreDSW;
+
+        //Output
         String resultado = String.format(
-                "=====Lista Ligada Desordenada=====\nProcura com o elemento: (%s) --> %s ns \nRetirar com o elemento: (%s) --> %s ns",
-                escolhido, resProcura, escolhido, (lista.tempoProcura + resRetirar)
+                "=====Teste de Procura=====\n" +
+                        "Elemento: %d\n" +
+                        "Lista Ligada          --> %d ns\n" +
+                        "Lista Ligada Ordenada --> %d ns\n" +
+                        "Arvore Binaria        --> %d ns\n" +
+                        "Arvore Binaria DWS    --> %d ns",
+                escolhido,
+                tempoLL,
+                tempoLLORD,
+                tempoArvore,
+                tempoArvoreDSW
         );
 
-        //Colocar o resultado no ficheiro (Append)
-        Ficheiro.exportarCSV(resultado, "export.csv");
-
-        //Limpar a lista
-        lista.limpar();
+        return resultado;
     }
 
-    public void LLOrdenada(ListaLigada lista, int[] n, int escolhido) {
-        //Colocar os números no array na lista
+    public String eliminar(ListaLigada lista, ListaLigadaOrdenada listaligadaOrdenada, ArvoreBinaria arv , ArvoreBinaria arvDSW ,int escolhido) {
+        //======LISTA======
+        long inicioLL = System.nanoTime();
+
+        //Procurar o elemento
+        lista.eliminar(escolhido);
+
+        long fimLL = System.nanoTime();
+        //=====================
+
+        //===LISTA ORDENADA====
+        long inicioLLORD = System.nanoTime();
+
+        listaligadaOrdenada.eliminar(escolhido);
+
+        long fimLLORD = System.nanoTime();
+        //=====================
+
+        //=====Arvore======
+        long inicioArvore = System.nanoTime();
+
+        arv.eliminar(escolhido);
+
+        long fimArvore = System.nanoTime();
+        //=================
+
+        //====Arvore DWS=====
+        long inicioArvoreDSW = System.nanoTime();
+
+        arvDSW.eliminar(escolhido);
+
+        long fimArvoreDSW = System.nanoTime();
+        //===================
+
+        //=====Aloca os tempos=====
+        long tempoLL = fimLL - inicioLL;
+        long tempoLLORD = fimLLORD - inicioLLORD;
+        long tempoArvore = fimArvore - inicioArvore;
+        long tempoArvoreDSW = fimArvoreDSW - inicioArvoreDSW;
+
+        //Output
+        String resultado = String.format(
+                "=====Teste de Eliminação=====\n" +
+                        "Elemento: %d\n" +
+                        "Lista Ligada          --> %d ns\n" +
+                        "Lista Ligada Ordenada --> %d ns\n" +
+                        "Arvore Binaria        --> %d ns\n" +
+                        "Arvore Binaria DWS    --> %d ns",
+                escolhido,
+                tempoLL,
+                tempoLLORD,
+                tempoArvore,
+                tempoArvoreDSW
+        );
+
+        return resultado;
+    }
+
+    public void InserirElementos(ListaLigada lista, ListaLigadaOrdenada listaligadaOrdenada, ArvoreBinaria arv, ArvoreBinaria arvDSW , int[] n) {
         for (int i = 0; i < n.length; i++) {
-            lista.inserirOrdem(n[i]);
+            lista.inserir(n[i]);
+            listaligadaOrdenada.inserir(n[i]);
+            arv.inserir(n[i]);
+            arvDSW.inserir(n[i]);
         }
-
-        //Procurar o elemento
-        lista.procurar(escolhido);
-        long resProcura = lista.tempoProcura;
-
-        //Remover o elemento
-        int pos = lista.procurar(escolhido);
-        long resRetirar = lista.retirar(pos);
-
-        //Output's
-        String resultado = String.format(
-                "\n=====Lista Ligada Ordenada=====" +
-                        "\nProcura com o elemento: (%s) --> %s ns " +
-                        "\nRetirar com o elemento: (%s) --> %s ns",
-                escolhido, resProcura, escolhido, (lista.tempoProcura + resRetirar)
-        );
-
-        //Colocar o resultado no ficheiro (Append)
-        Ficheiro.exportarCSV(resultado, "export.csv");
-
-        //Limpar a lista
-        lista.limpar();
     }
-
-    public void ArvoreBin(ArvoreBinaria arvoreBinaria, int[] n, int escolhido) {
-        //Inserir os elementos na árvore
-        arvoreBinaria.AddElementos(n);
-
-        //Procurar o elemento
-        long resElem = arvoreBinaria.procuraElemento(escolhido);
-
-        //Remover o elemento
-        long resEliminar = arvoreBinaria.eliminar(escolhido);
-
-        //Output's
-        String resultado = String.format(
-                "\n=====Árvore Binária=====\nProcura com o elemento: (%s) --> %s ns\nEliminar com o elemento: (%s) --> %s ns",
-                escolhido, resElem, escolhido, resEliminar
-        );
-
-        //Colocar o resultado no ficheiro (Append)
-        Ficheiro.exportarCSV(resultado, "export.csv");
-
-        arvoreBinaria.limpar();
-    }
-
-    public void ArvoreBinBalanced(ArvoreBinariaBalanced arvoreBinariaBalanced, int[] n, int escolhido) {
-        //Inserir elementos na árvore
-        arvoreBinariaBalanced.AddElementos(n);
-
-        //Procurar o elemento
-        long resElem = arvoreBinariaBalanced.procuraElemento(escolhido);
-
-        //Eliminar o elemento
-        long resEliminar = arvoreBinariaBalanced.eliminar(escolhido);
-
-        //Output's
-        String resultado = String.format(
-                "\n=====Árvore Binária Balanceada=====\nProcura com o elemento: (%s) --> %s ns\nEliminar com o elemento: (%s) --> %s ns",
-                escolhido, resElem, escolhido, resEliminar
-        );
-
-        //Colocar o resultado no ficheiro (Append)
-        Ficheiro.exportarCSV(resultado, "export.csv");
-
-        arvoreBinariaBalanced.limpar();
-    }
-
 }
