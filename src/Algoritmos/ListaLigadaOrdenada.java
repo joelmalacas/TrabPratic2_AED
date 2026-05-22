@@ -1,5 +1,9 @@
 package Algoritmos;
 
+/**
+ * Lista ligada simples mantida em ordem crescente.
+ * A ordenação permite terminar a pesquisa antecipadamente.
+ */
 public class ListaLigadaOrdenada {
 
     class NoLista {
@@ -19,6 +23,7 @@ public class ListaLigadaOrdenada {
         this.cabeca = null;
     }
 
+    /** Insere o valor na posição correta para manter a lista ordenada. */
     public void inserir(int valor) {
         NoLista atual = cabeca;
 
@@ -34,6 +39,7 @@ public class ListaLigadaOrdenada {
         atual.proximo = new NoLista(valor, atual.proximo);
     }
 
+    /** Pesquisa o valor aproveitando a ordenação. */
     public boolean procurar(int valor) {
         NoLista atual = cabeca;
         while (atual != null && atual.valor <= valor) {
@@ -45,6 +51,7 @@ public class ListaLigadaOrdenada {
         return false;
     }
 
+    /** Remove o valor da lista mantendo a ordenação. */
     public boolean eliminar(int valor) {
         NoLista anterior = cabeca;
 

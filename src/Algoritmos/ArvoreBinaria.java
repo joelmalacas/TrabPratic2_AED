@@ -1,5 +1,10 @@
 package Algoritmos;
 
+/**
+ * Árvore Binária com suporte ao algoritmo de balanceamento DSW.
+ * Cada nó mantém referência para o pai, filho esquerdo e filho direito.
+ */
+
 public class ArvoreBinaria {
 
     class NoArvore {
@@ -19,6 +24,7 @@ public class ArvoreBinaria {
         this.raiz = null;
     }
 
+    /** Insere um novo valor mantendo a propriedade da AB.*/
     public void inserir(int novo) {
         NoArvore novoNo = new NoArvore(novo);
         NoArvore anterior = null;
@@ -42,6 +48,7 @@ public class ArvoreBinaria {
         novoNo.pai = anterior;
     }
 
+    /** Pesquisa um valor na árvore; devolve true se encontrado.*/
     public boolean procurar(int valor) {
         NoArvore atual = raiz;
         while (atual != null) {
@@ -55,6 +62,7 @@ public class ArvoreBinaria {
         return false;
     }
 
+    /** Remove um valor da árvore.*/
     public boolean eliminar(int valor) {
         NoArvore atual = raiz;
         NoArvore aApagar = null;
@@ -96,6 +104,7 @@ public class ArvoreBinaria {
         return true;
     }
 
+    /** Devolve o sucessor in-order de um nó.*/
     private NoArvore sucessor(NoArvore pos) {
         NoArvore atual = pos.dir;
         while (atual.esq != null)
@@ -107,6 +116,7 @@ public class ArvoreBinaria {
      * DSW - DAY-STOUT-WARREN
      */
 
+    /** Rotação direita: move o neto para a posição do filho.*/
     private void rotacaoDireira(NoArvore pai, NoArvore filho) {
         NoArvore neto = filho.esq;
         NoArvore outro = neto.dir;
@@ -121,6 +131,7 @@ public class ArvoreBinaria {
             outro.pai = filho;
     }
 
+    /** Rotação esquerda: move o neto para a posição do filho.*/
     private void rotacaoEsquerda(NoArvore pai, NoArvore filho) {
         NoArvore neto = filho.dir;
         NoArvore outro = neto.esq;
@@ -135,6 +146,7 @@ public class ArvoreBinaria {
             outro.pai = filho;
     }
 
+    /** Converte a árvore numa vinha via rotações à direita e devolve o número de nós.*/
     private int treeToVine(NoArvore pseudo) {
         int totalNos = 0;
         NoArvore atual = pseudo.dir;
@@ -152,6 +164,7 @@ public class ArvoreBinaria {
         return totalNos;
     }
 
+    /** Converte a vinha numa árvore balanceada através de rondas de compressão.*/
     private void vineToTree(NoArvore pseudo, int n) {
         int m = maiorPot2MenorIgual(n + 1) - 1;
         compressao(pseudo, n - m);
@@ -162,6 +175,7 @@ public class ArvoreBinaria {
         }
     }
 
+    /** Aplica rotações à esquerda ao longo da vinha, reduzindo a sua altura. */
     private void compressao(NoArvore pseudo, int j) {
         NoArvore pai = pseudo;
 

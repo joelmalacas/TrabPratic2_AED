@@ -1,5 +1,9 @@
 package Algoritmos;
 
+/**
+ * Lista ligada simples sem ordenação.
+ * A inserção é feita sempre na cabeça da lista — O(1).
+ */
 public class ListaLigada {
 
     class NoLista {
@@ -19,10 +23,12 @@ public class ListaLigada {
         this.cabeca = null;
     }
 
+    /** Insere um novo valor no início da lista. */
     public void inserir (int valor){
         cabeca = new NoLista(valor, cabeca);
     }
 
+    /** Percorre a lista à procura do valor e devolve true se encontrado. */
     public boolean procurar (int valor){
         NoLista atual = cabeca;
         while (atual != null){
@@ -34,6 +40,10 @@ public class ListaLigada {
         return false;
     }
 
+    /**
+     * Remove a primeira ocorrência do valor.
+     * Trata separadamente o caso em que o nó a remover é a cabeça.
+     */
     public boolean eliminar(int valor) {
 
         NoLista anterior = cabeca;
